@@ -1,482 +1,81 @@
 {
-  "generated_at": "2026-12-02T09:23:26.946717+00:00",
+  "generated_at": "2026-12-03T11:53:52.279795+00:00",
   "results": [
     {
       "source": "dexscreener-boosted",
-      "symbol": "BUFFET",
-      "name": "Warren Buffet",
-      "address": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
-      "price_usd": "0.0001120",
-      "market_cap_usd": 112062,
-      "liquidity_usd": 24121.66,
-      "volume_24h_usd": 1288841.07,
-      "price_change_24h_pct": 1.47,
-      "created_age_hours": 6.409729999321832,
-      "url": "https://dexscreener.com/solana/cjrwv2tyzewnsbb6tuy67pjphnbuqamia3tlteswzhnw",
+      "symbol": "PUMP",
+      "name": "Pump Wrapped",
+      "address": "8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump",
+      "price_usd": "0.000006405",
+      "market_cap_usd": 6398,
+      "liquidity_usd": 5190.37,
+      "volume_24h_usd": 306827.27,
+      "price_change_24h_pct": -86.18,
+      "created_age_hours": 14.514809956665038,
+      "url": "https://dexscreener.com/solana/cpknuvx9vdjvhp8jzgsc82ikcm7y4kvbsrzcju6olvst",
       "raw": {
         "chainId": "solana",
         "dexId": "pumpswap",
-        "url": "https://dexscreener.com/solana/cjrwv2tyzewnsbb6tuy67pjphnbuqamia3tlteswzhnw",
-        "pairAddress": "CJrwV2TYzEwNsBB6TUY67pJPHnBUqAmia3tLTeSWzHNW",
+        "url": "https://dexscreener.com/solana/cpknuvx9vdjvhp8jzgsc82ikcm7y4kvbsrzcju6olvst",
+        "pairAddress": "CpKnUvX9vDjvhp8JzGsC82ikCM7y4KvbSRZcju6oLvsT",
         "baseToken": {
-          "address": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
-          "name": "Warren Buffet",
-          "symbol": "BUFFET"
+          "address": "8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump",
+          "name": "Pump Wrapped",
+          "symbol": "PUMP"
         },
         "quoteToken": {
-          "address": "So11111111111111111111111111111111111111112",
-          "name": "Wrapped SOL",
-          "symbol": "SOL"
+          "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+          "name": "Pump",
+          "symbol": "PUMP"
         },
-        "priceNative": "0.000001542",
-        "priceUsd": "0.0001120",
+        "priceNative": "0.002446",
+        "priceUsd": "0.000006405",
         "txns": {
           "m5": {
-            "buys": 806,
-            "sells": 94
+            "buys": 5,
+            "sells": 1
           },
           "h1": {
-            "buys": 11161,
-            "sells": 1220
+            "buys": 12,
+            "sells": 10
           },
           "h6": {
-            "buys": 54731,
-            "sells": 15144
+            "buys": 172,
+            "sells": 154
           },
           "h24": {
-            "buys": 61078,
-            "sells": 18685
+            "buys": 5377,
+            "sells": 3882
           }
         },
         "volume": {
-          "h24": 1288841.07,
-          "h6": 358826.34,
-          "h1": 22516.87,
-          "m5": 2358.3
+          "h24": 306827.27,
+          "h6": 8359.4,
+          "h1": 621.8,
+          "m5": 227.56
         },
         "priceChange": {
-          "m5": 3.62,
-          "h1": -8.31,
-          "h6": -82.08,
-          "h24": 1.47
+          "m5": 12.64,
+          "h1": 9.8,
+          "h6": -65.06,
+          "h24": -86.18
         },
         "liquidity": {
-          "base": 113249174,
-          "quote": 157.3837,
-          "usd": 24121.66
+          "base": 538517185,
+          "quote": 664906,
+          "usd": 5190.37
         },
-        "fdv": 112062,
-        "marketCap": 112062,
-        "pairCreatedAt": 1796180319000,
+        "fdv": 6398,
+        "marketCap": 6398,
+        "pairCreatedAt": 1796246573000,
         "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/7p9LTDGKVFqSvrdQ?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/_6bLP49dPnnLYiHv?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump?timestamp=1796203200000",
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/m8rTfKlPFP3m1r_q?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/CRtmL7oyUvz9M0VL?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump?timestamp=1796298600000",
           "websites": [],
           "socials": [
             {
-              "url": "https://x.com/WarrenBuffetX",
-              "type": "twitter"
-            }
-          ]
-        },
-        "boosts": {
-          "active": 50
-        }
-      },
-      "score": 46.296,
-      "risk_score": 80,
-      "risk_score_raw": 115201,
-      "risk_label": "danger",
-      "risks_detail": [
-        "Creator history of rugged tokens"
-      ],
-      "mint_authority_renounced": true,
-      "freeze_authority_renounced": true,
-      "lp_locked_pct": 100,
-      "holder_count": 5496,
-      "top10_holder_pct": 18.8
-    },
-    {
-      "source": "dexscreener-boosted",
-      "symbol": "Appix0",
-      "name": "Appix0",
-      "address": "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
-      "price_usd": "0.0002165",
-      "market_cap_usd": 216573,
-      "liquidity_usd": 35311.61,
-      "volume_24h_usd": 1686346.36,
-      "price_change_24h_pct": 612,
-      "created_age_hours": 3.859183937988281,
-      "url": "https://dexscreener.com/solana/gg3czef3i9pykxvejygvoheetl2tzshvyq163tbzfpj",
-      "raw": {
-        "chainId": "solana",
-        "dexId": "pumpswap",
-        "url": "https://dexscreener.com/solana/gg3czef3i9pykxvejygvoheetl2tzshvyq163tbzfpj",
-        "pairAddress": "gG3cZef3i9pykXveJYGVoHeEtL2tzshVyQ163TbzFPJ",
-        "baseToken": {
-          "address": "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
-          "name": "Appix0",
-          "symbol": "Appix0"
-        },
-        "quoteToken": {
-          "address": "So11111111111111111111111111111111111111112",
-          "name": "Wrapped SOL",
-          "symbol": "SOL"
-        },
-        "priceNative": "0.000002981",
-        "priceUsd": "0.0002165",
-        "txns": {
-          "m5": {
-            "buys": 158,
-            "sells": 90
-          },
-          "h1": {
-            "buys": 1349,
-            "sells": 1150
-          },
-          "h6": {
-            "buys": 13896,
-            "sells": 12277
-          },
-          "h24": {
-            "buys": 13896,
-            "sells": 12277
-          }
-        },
-        "volume": {
-          "h24": 1686346.36,
-          "h6": 1686346.36,
-          "h1": 240694.02,
-          "m5": 22558.46
-        },
-        "priceChange": {
-          "m5": 29.3,
-          "h1": -47.21,
-          "h6": 612,
-          "h24": 612
-        },
-        "liquidity": {
-          "base": 81779267,
-          "quote": 242.3296,
-          "usd": 35311.61
-        },
-        "fdv": 216573,
-        "marketCap": 216573,
-        "pairCreatedAt": 1796189501000,
-        "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/y_bKsFqrw-DZTFvw?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/Dtx5HWna_6fh6iMu?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump?timestamp=1796203200000",
-          "websites": [
-            {
-              "url": "https://appix0.pro/",
-              "label": "Website"
-            }
-          ],
-          "socials": [
-            {
-              "url": "https://x.com/appix0",
-              "type": "twitter"
-            }
-          ]
-        },
-        "boosts": {
-          "active": 50
-        }
-      },
-      "score": 43.917,
-      "risk_score": 1,
-      "risk_score_raw": 1,
-      "risk_label": null,
-      "risks_detail": [],
-      "mint_authority_renounced": true,
-      "freeze_authority_renounced": true,
-      "lp_locked_pct": 100,
-      "holder_count": 2342,
-      "top10_holder_pct": 20.3
-    },
-    {
-      "source": "dexscreener-boosted",
-      "symbol": "OFFCUT",
-      "name": "Offcut",
-      "address": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
-      "price_usd": "0.00008044",
-      "market_cap_usd": 80223,
-      "liquidity_usd": 20780.95,
-      "volume_24h_usd": 922833.56,
-      "price_change_24h_pct": 150,
-      "created_age_hours": 11.700860052422417,
-      "url": "https://dexscreener.com/solana/hlgsw76rutx6lcmcgao8okfk4hiyergayt2cmcyewxxp",
-      "raw": {
-        "chainId": "solana",
-        "dexId": "pumpswap",
-        "url": "https://dexscreener.com/solana/hlgsw76rutx6lcmcgao8okfk4hiyergayt2cmcyewxxp",
-        "pairAddress": "HLgsW76RuTX6LcMCGao8oKfk4HiyErgAYT2cmCyeWxXP",
-        "baseToken": {
-          "address": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
-          "name": "Offcut",
-          "symbol": "OFFCUT"
-        },
-        "quoteToken": {
-          "address": "So11111111111111111111111111111111111111112",
-          "name": "Wrapped SOL",
-          "symbol": "SOL"
-        },
-        "priceNative": "0.000001107",
-        "priceUsd": "0.00008044",
-        "txns": {
-          "m5": {
-            "buys": 13,
-            "sells": 15
-          },
-          "h1": {
-            "buys": 98,
-            "sells": 84
-          },
-          "h6": {
-            "buys": 982,
-            "sells": 710
-          },
-          "h24": {
-            "buys": 14064,
-            "sells": 10339
-          }
-        },
-        "volume": {
-          "h24": 922833.56,
-          "h6": 64297.39,
-          "h1": 3971.34,
-          "m5": 718.99
-        },
-        "priceChange": {
-          "m5": 10.32,
-          "h1": 21.49,
-          "h6": 14.75,
-          "h24": 150
-        },
-        "liquidity": {
-          "base": 137132392,
-          "quote": 134.2381,
-          "usd": 20780.95
-        },
-        "fdv": 80223,
-        "marketCap": 80223,
-        "pairCreatedAt": 1796161271000,
-        "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/ZjBTfPuyQtmJEwVF?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/K-CwMs5FQbUg5jz-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump?timestamp=1796203200000",
-          "websites": [
-            {
-              "url": "https://offcut.bot/",
-              "label": "Website"
-            }
-          ],
-          "socials": [
-            {
-              "url": "https://x.com/offcutbot",
-              "type": "twitter"
-            }
-          ]
-        },
-        "boosts": {
-          "active": 20
-        }
-      },
-      "score": 33.583,
-      "risk_score": 1,
-      "risk_score_raw": 1,
-      "risk_label": null,
-      "risks_detail": [],
-      "mint_authority_renounced": true,
-      "freeze_authority_renounced": true,
-      "lp_locked_pct": 100,
-      "holder_count": 2900,
-      "top10_holder_pct": 37.3
-    },
-    {
-      "source": "dexscreener-boosted",
-      "symbol": "BIBBLOOP",
-      "name": "BIBBLOOP",
-      "address": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
-      "price_usd": "0.0002957",
-      "market_cap_usd": 285380,
-      "liquidity_usd": 39636.39,
-      "volume_24h_usd": 658679.48,
-      "price_change_24h_pct": 884,
-      "created_age_hours": 4.698841897040474,
-      "url": "https://dexscreener.com/solana/cnjr8yahzxtqvxgfrcrtjkvqech3kcvteqjdqsqg9pxp",
-      "raw": {
-        "chainId": "solana",
-        "dexId": "pumpswap",
-        "url": "https://dexscreener.com/solana/cnjr8yahzxtqvxgfrcrtjkvqech3kcvteqjdqsqg9pxp",
-        "pairAddress": "CNJR8yAhZxTqVXgFRCRTjKvqeCh3KCVTEqjDqsqG9pXp",
-        "baseToken": {
-          "address": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
-          "name": "BIBBLOOP",
-          "symbol": "BIBBLOOP"
-        },
-        "quoteToken": {
-          "address": "So11111111111111111111111111111111111111112",
-          "name": "Wrapped SOL",
-          "symbol": "SOL"
-        },
-        "priceNative": "0.000004072",
-        "priceUsd": "0.0002957",
-        "txns": {
-          "m5": {
-            "buys": 151,
-            "sells": 59
-          },
-          "h1": {
-            "buys": 3559,
-            "sells": 2166
-          },
-          "h6": {
-            "buys": 11866,
-            "sells": 5609
-          },
-          "h24": {
-            "buys": 11866,
-            "sells": 5609
-          }
-        },
-        "volume": {
-          "h24": 658679.48,
-          "h6": 658679.48,
-          "h1": 155426.18,
-          "m5": 26082.16
-        },
-        "priceChange": {
-          "m5": -7.82,
-          "h1": 1.69,
-          "h6": 884,
-          "h24": 884
-        },
-        "liquidity": {
-          "base": 69153207,
-          "quote": 264.09867,
-          "usd": 39636.39
-        },
-        "fdv": 285380,
-        "marketCap": 285380,
-        "pairCreatedAt": 1796186478000,
-        "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/8Ef89v5BzQa5jTJp?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/QKySMVUVehvrTHs8?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump?timestamp=1796203200000",
-          "websites": [
-            {
-              "url": "https://bibbloop.pro/",
-              "label": "Website"
-            }
-          ],
-          "socials": [
-            {
-              "url": "https://x.com/smallbibbloop",
-              "type": "twitter"
-            }
-          ]
-        },
-        "boosts": {
-          "active": 100
-        }
-      },
-      "score": 14.991,
-      "risk_score": 1,
-      "risk_score_raw": 1,
-      "risk_label": null,
-      "risks_detail": [],
-      "mint_authority_renounced": true,
-      "freeze_authority_renounced": true,
-      "lp_locked_pct": 100,
-      "holder_count": 3707,
-      "top10_holder_pct": 20.7
-    },
-    {
-      "source": "dexscreener-boosted",
-      "symbol": "AI",
-      "name": "Amazon Inu",
-      "address": "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-      "price_usd": "0.0001187",
-      "market_cap_usd": 118726,
-      "liquidity_usd": 26276.26,
-      "volume_24h_usd": 505867.29,
-      "price_change_24h_pct": 347,
-      "created_age_hours": 12.872302499593099,
-      "url": "https://dexscreener.com/solana/8fbatmnjmybhvftxjrufsbkazojj3g7tijaksndgfsdt",
-      "raw": {
-        "chainId": "solana",
-        "dexId": "raydium",
-        "url": "https://dexscreener.com/solana/8fbatmnjmybhvftxjrufsbkazojj3g7tijaksndgfsdt",
-        "pairAddress": "8FBaTmnjMYbHvftxjRufsbkazojj3G7tijAkSndgfSdt",
-        "labels": [
-          "CPMM"
-        ],
-        "baseToken": {
-          "address": "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-          "name": "Amazon Inu",
-          "symbol": "AI"
-        },
-        "quoteToken": {
-          "address": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
-          "name": "Amazon.com xStock",
-          "symbol": "AMZNx"
-        },
-        "priceNative": "0.0000004533",
-        "priceUsd": "0.0001187",
-        "txns": {
-          "m5": {
-            "buys": 61,
-            "sells": 59
-          },
-          "h1": {
-            "buys": 155,
-            "sells": 121
-          },
-          "h6": {
-            "buys": 507,
-            "sells": 401
-          },
-          "h24": {
-            "buys": 5929,
-            "sells": 4461
-          }
-        },
-        "volume": {
-          "h24": 505867.29,
-          "h6": 54598.47,
-          "h1": 22310.61,
-          "m5": 12462.36
-        },
-        "priceChange": {
-          "m5": 58.57,
-          "h1": 130,
-          "h6": 49.19,
-          "h24": 347
-        },
-        "liquidity": {
-          "base": 110658878,
-          "quote": 50.1632,
-          "usd": 26276.26
-        },
-        "fdv": 118726,
-        "marketCap": 118726,
-        "pairCreatedAt": 1796157054000,
-        "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/-Jfjq07Fbr8vyIbK?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/BBmzY5cgsKIxf9Jf?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ?timestamp=1796203200000",
-          "websites": [
-            {
-              "url": "https://x.com/search?q=amazon%20ai%20&src=typed_query",
-              "label": "Website"
-            }
-          ],
-          "socials": [
-            {
-              "url": "https://x.com/WatcherGuru/status/2127844899479306417",
+              "url": "https://x.com/Pumpfun/status/2128237848507871626",
               "type": "twitter"
             }
           ]
@@ -485,97 +84,100 @@
           "active": 10
         }
       },
-      "score": 14.089,
-      "risk_score": 1,
-      "risk_score_raw": 1,
-      "risk_label": null,
-      "risks_detail": [],
+      "score": 41.239,
+      "risk_score": 35,
+      "risk_score_raw": 3263,
+      "risk_label": "warn",
+      "risks_detail": [
+        "Copycat token",
+        "Low Liquidity"
+      ],
       "mint_authority_renounced": true,
       "freeze_authority_renounced": true,
       "lp_locked_pct": 100,
-      "holder_count": 1450,
-      "top10_holder_pct": 33.2
+      "holder_count": 972,
+      "top10_holder_pct": 72.3
     },
     {
       "source": "dexscreener-boosted",
-      "symbol": "CatBoy",
-      "name": "CatBoy",
-      "address": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
-      "price_usd": "0.002286",
-      "market_cap_usd": 2286364,
-      "liquidity_usd": 112353.07,
-      "volume_24h_usd": 1423594.76,
-      "price_change_24h_pct": 2348,
-      "created_age_hours": 9.086602903035482,
-      "url": "https://dexscreener.com/solana/evsnvnuzckxundtwga3bdmkygqlbydarajhz6dikqp6b",
+      "symbol": "MARS",
+      "name": "Marscoin",
+      "address": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+      "price_usd": "0.0008427",
+      "market_cap_usd": 842788,
+      "liquidity_usd": 65696.33,
+      "volume_24h_usd": 2014897.76,
+      "price_change_24h_pct": 756,
+      "created_age_hours": 8.104442568427192,
+      "url": "https://dexscreener.com/solana/43gs1zqjafqyhnjcunkwrkxenadgqyapm1acvtkbrc5r",
       "raw": {
         "chainId": "solana",
         "dexId": "pumpswap",
-        "url": "https://dexscreener.com/solana/evsnvnuzckxundtwga3bdmkygqlbydarajhz6dikqp6b",
-        "pairAddress": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+        "url": "https://dexscreener.com/solana/43gs1zqjafqyhnjcunkwrkxenadgqyapm1acvtkbrc5r",
+        "pairAddress": "43gS1ZQJAFQYhnJcunkWrKxENaDgQYaPm1aCVTKBRC5R",
         "baseToken": {
-          "address": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
-          "name": "CatBoy",
-          "symbol": "CatBoy"
+          "address": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+          "name": "Marscoin",
+          "symbol": "MARS"
         },
         "quoteToken": {
           "address": "So11111111111111111111111111111111111111112",
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00003147",
-        "priceUsd": "0.002286",
+        "priceNative": "0.00001305",
+        "priceUsd": "0.0008427",
         "txns": {
           "m5": {
-            "buys": 565,
-            "sells": 617
+            "buys": 471,
+            "sells": 578
           },
           "h1": {
-            "buys": 7195,
-            "sells": 7675
+            "buys": 7366,
+            "sells": 6802
           },
           "h6": {
-            "buys": 43090,
-            "sells": 44270
+            "buys": 51932,
+            "sells": 34821
           },
           "h24": {
-            "buys": 59580,
-            "sells": 60865
+            "buys": 80128,
+            "sells": 50664
           }
         },
         "volume": {
-          "h24": 1423594.76,
-          "h6": 336176.6,
-          "h1": 46653.56,
-          "m5": 2824.89
+          "h24": 2014897.76,
+          "h6": 232492.72,
+          "h1": 28793.4,
+          "m5": 1634.18
         },
         "priceChange": {
-          "m5": 3.92,
-          "h1": 4.89,
-          "h6": 40.08,
-          "h24": 2348
+          "m5": 1.4,
+          "h1": -0.45,
+          "h6": 42.73,
+          "h24": 756
         },
         "liquidity": {
-          "base": 24762688,
-          "quote": 767.404,
-          "usd": 112353.07
+          "base": 39617723,
+          "quote": 500.5732,
+          "usd": 65696.33
         },
-        "fdv": 2286364,
-        "marketCap": 2286364,
-        "pairCreatedAt": 1796170682000,
+        "fdv": 842788,
+        "marketCap": 842788,
+        "pairCreatedAt": 1796269650000,
         "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/DWBQXGWxt5keA0Ig?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/d5rnTI6bb19uZLz2?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump?timestamp=1796203200000",
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/jPQyh0Tqki8620Fi?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/gTCNBZb-jAKMMN2K?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump?timestamp=1796298600000",
           "websites": [
             {
-              "url": "https://thecatboytoken.site",
+              "url": "https://marscoinmeme.site",
               "label": "Website"
             }
           ],
           "socials": [
             {
-              "url": "https://x.com/thecatboyzx",
+              "url": "https://x.com/MarsCoinMemeSOL",
               "type": "twitter"
             }
           ]
@@ -584,30 +186,125 @@
           "active": 100
         }
       },
-      "score": 10.272,
-      "risk_score": 29,
-      "risk_score_raw": 2101,
-      "risk_label": "warn",
-      "risks_detail": [
-        "High holder correlation"
-      ],
+      "score": 25.491,
+      "risk_score": 1,
+      "risk_score_raw": 1,
+      "risk_label": null,
+      "risks_detail": [],
       "mint_authority_renounced": true,
       "freeze_authority_renounced": true,
       "lp_locked_pct": 100,
-      "holder_count": 9531,
-      "top10_holder_pct": 12.9
+      "holder_count": 5076,
+      "top10_holder_pct": 16.9
+    },
+    {
+      "source": "dexscreener-boosted",
+      "symbol": "QI",
+      "name": "Quantum Inu",
+      "address": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3",
+      "price_usd": "0.0001492",
+      "market_cap_usd": 149205,
+      "liquidity_usd": 26757.38,
+      "volume_24h_usd": 42587.03,
+      "price_change_24h_pct": 447,
+      "created_age_hours": 0.2386485848659939,
+      "url": "https://dexscreener.com/solana/guc5pkeen8ydghhpzhpdg6zynjquwwn5yoh2zdmebpsh",
+      "raw": {
+        "chainId": "solana",
+        "dexId": "raydium",
+        "url": "https://dexscreener.com/solana/guc5pkeen8ydghhpzhpdg6zynjquwwn5yoh2zdmebpsh",
+        "pairAddress": "GUC5PKEEn8YDGHhPzhPDg6ZyNjquWWN5Yoh2ZdmEBpsh",
+        "labels": [
+          "CPMM"
+        ],
+        "baseToken": {
+          "address": "6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3",
+          "name": "Quantum Inu",
+          "symbol": "QI"
+        },
+        "quoteToken": {
+          "address": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+          "name": "Anthropic PreStocks",
+          "symbol": "ANTHROPIC"
+        },
+        "priceNative": "0.0000001739",
+        "priceUsd": "0.0001492",
+        "txns": {
+          "m5": {
+            "buys": 49,
+            "sells": 54
+          },
+          "h1": {
+            "buys": 359,
+            "sells": 236
+          },
+          "h6": {
+            "buys": 359,
+            "sells": 236
+          },
+          "h24": {
+            "buys": 359,
+            "sells": 236
+          }
+        },
+        "volume": {
+          "h24": 42587.03,
+          "h6": 42587.03,
+          "h1": 42587.03,
+          "m5": 6696.42
+        },
+        "priceChange": {
+          "m5": 32.14,
+          "h1": 447,
+          "h6": 447,
+          "h24": 447
+        },
+        "liquidity": {
+          "base": 89666326,
+          "quote": 15.6016,
+          "usd": 26757.38
+        },
+        "fdv": 149205,
+        "marketCap": 149205,
+        "pairCreatedAt": 1796297967000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/TnhgKZyr4jCle4Tu?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/TMYi_5ZX2I-cSQAs?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3?timestamp=1796298600000",
+          "websites": [],
+          "socials": [
+            {
+              "url": "https://x.com/elonmusk/status/2128358091607642482",
+              "type": "twitter"
+            }
+          ]
+        },
+        "boosts": {
+          "active": 100
+        }
+      },
+      "score": 1.584,
+      "risk_score": 1,
+      "risk_score_raw": 1,
+      "risk_label": null,
+      "risks_detail": [],
+      "mint_authority_renounced": true,
+      "freeze_authority_renounced": true,
+      "lp_locked_pct": 100,
+      "holder_count": 195,
+      "top10_holder_pct": 73.9
     },
     {
       "source": "dexscreener-boosted",
       "symbol": "FUNNY",
       "name": "Funny Money",
       "address": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "price_usd": "0.0002195",
-      "market_cap_usd": 219577,
-      "liquidity_usd": 32344.83,
-      "volume_24h_usd": 60503.82,
-      "price_change_24h_pct": 626,
-      "created_age_hours": 18.715348346693247,
+      "price_usd": "0.0003385",
+      "market_cap_usd": 338552,
+      "liquidity_usd": 38301.87,
+      "volume_24h_usd": 34914.21,
+      "price_change_24h_pct": 53.63,
+      "created_age_hours": 45.22423289415148,
       "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
       "raw": {
         "chainId": "solana",
@@ -624,50 +321,50 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.000003023",
-        "priceUsd": "0.0002195",
+        "priceNative": "0.000005245",
+        "priceUsd": "0.0003385",
         "txns": {
           "m5": {
-            "buys": 84,
-            "sells": 80
+            "buys": 117,
+            "sells": 119
           },
           "h1": {
-            "buys": 1136,
-            "sells": 1090
+            "buys": 1875,
+            "sells": 1834
           },
           "h6": {
-            "buys": 7006,
-            "sells": 6598
+            "buys": 11697,
+            "sells": 11289
           },
           "h24": {
-            "buys": 11059,
-            "sells": 10388
+            "buys": 35412,
+            "sells": 33835
           }
         },
         "volume": {
-          "h24": 60503.82,
-          "h6": 8678.22,
-          "h1": 721.45,
-          "m5": 65.32
+          "h24": 34914.21,
+          "h6": 7020.81,
+          "h1": 1014.17,
+          "m5": 51.73
         },
         "priceChange": {
-          "m5": -2.14,
-          "h1": -4.14,
-          "h6": -1.57,
-          "h24": 626
+          "m5": -2.04,
+          "h1": 2.77,
+          "h6": 20.6,
+          "h24": 53.63
         },
         "liquidity": {
-          "base": 76142866,
-          "quote": 215.1394,
-          "usd": 32344.83
+          "base": 57949002,
+          "quote": 289.4813,
+          "usd": 38301.87
         },
-        "fdv": 219577,
-        "marketCap": 219577,
+        "fdv": 338552,
+        "marketCap": 338552,
         "pairCreatedAt": 1796136019000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/snV60SbQUzPh6g7r?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/DtZncUPEEWW1UUul?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?timestamp=1796203200000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?timestamp=1796298600000",
           "websites": [
             {
               "url": "https://funnymoney.wtf/",
@@ -685,108 +382,7 @@
           "active": 10
         }
       },
-      "score": 1.141,
-      "risk_score": 45,
-      "risk_score_raw": 7201,
-      "risk_label": "danger",
-      "risks_detail": [
-        "Creator history of rugged tokens"
-      ],
-      "mint_authority_renounced": true,
-      "freeze_authority_renounced": true,
-      "lp_locked_pct": 100,
-      "holder_count": 220,
-      "top10_holder_pct": 37.7
-    },
-    {
-      "source": "dexscreener-boosted",
-      "symbol": "NAUGHTY",
-      "name": "Naughty List",
-      "address": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-      "price_usd": "0.0002197",
-      "market_cap_usd": 219738,
-      "liquidity_usd": 32492.38,
-      "volume_24h_usd": 102971.28,
-      "price_change_24h_pct": 72.59,
-      "created_age_hours": 33.853116301405166,
-      "url": "https://dexscreener.com/solana/4rltazp37cxrx1lj5fo1gzn6vwf9pos8cwvmmbbjbubr",
-      "raw": {
-        "chainId": "solana",
-        "dexId": "pumpswap",
-        "url": "https://dexscreener.com/solana/4rltazp37cxrx1lj5fo1gzn6vwf9pos8cwvmmbbjbubr",
-        "pairAddress": "4RLTAZp37cxrx1Lj5fo1gZn6vWf9PoS8CWVMMBbJBubR",
-        "baseToken": {
-          "address": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-          "name": "Naughty List",
-          "symbol": "NAUGHTY"
-        },
-        "quoteToken": {
-          "address": "So11111111111111111111111111111111111111112",
-          "name": "Wrapped SOL",
-          "symbol": "SOL"
-        },
-        "priceNative": "0.000003025",
-        "priceUsd": "0.0002197",
-        "txns": {
-          "m5": {
-            "buys": 83,
-            "sells": 74
-          },
-          "h1": {
-            "buys": 1111,
-            "sells": 1048
-          },
-          "h6": {
-            "buys": 6815,
-            "sells": 6428
-          },
-          "h24": {
-            "buys": 11614,
-            "sells": 10862
-          }
-        },
-        "volume": {
-          "h24": 102971.28,
-          "h6": 6675.52,
-          "h1": 825.99,
-          "m5": 76.24
-        },
-        "priceChange": {
-          "m5": 0.21,
-          "h1": -0.32,
-          "h6": -2,
-          "h24": 72.59
-        },
-        "liquidity": {
-          "base": 77265181,
-          "quote": 213.6076,
-          "usd": 32492.38
-        },
-        "fdv": 219738,
-        "marketCap": 219738,
-        "pairCreatedAt": 1796081523000,
-        "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/eA9WsQgZH3MN2dJo?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/TFWKILp7N40j4mS3?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?timestamp=1796203200000",
-          "websites": [
-            {
-              "url": "https://naughtylist.page/",
-              "label": "Website"
-            }
-          ],
-          "socials": [
-            {
-              "url": "https://x.com/naughtylistpage",
-              "type": "twitter"
-            }
-          ]
-        },
-        "boosts": {
-          "active": 10
-        }
-      },
-      "score": 0.934,
+      "score": 0.182,
       "risk_score": 1,
       "risk_score_raw": 1,
       "risk_label": null,
@@ -794,8 +390,8 @@
       "mint_authority_renounced": true,
       "freeze_authority_renounced": true,
       "lp_locked_pct": 100,
-      "holder_count": 241,
-      "top10_holder_pct": 32.3
+      "holder_count": 288,
+      "top10_holder_pct": 35.8
     }
   ]
 }
