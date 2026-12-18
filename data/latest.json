@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T14:02:32.401899+00:00",
+  "generated_at": "2026-12-18T18:49:19.078829+00:00",
   "results": [
     {
       "source": "dexscreener-boosted",
       "symbol": "Ah-Dai",
       "name": "Ah-Dai",
       "address": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
-      "price_usd": "0.00005245",
-      "market_cap_usd": 52453,
-      "liquidity_usd": 13958.82,
-      "volume_24h_usd": 317887.79,
-      "price_change_24h_pct": 127,
-      "created_age_hours": 8.650334324476454,
+      "price_usd": "0.000008581",
+      "market_cap_usd": 8582,
+      "liquidity_usd": 5217.84,
+      "volume_24h_usd": 376110.2,
+      "price_change_24h_pct": -62.81,
+      "created_age_hours": 13.428466656765407,
       "url": "https://dexscreener.com/solana/c1uxn3bok3lqt8zyycjrhc9djvwfjqok8jlrrjwjqs1u",
       "raw": {
         "chainId": "solana",
@@ -28,50 +28,50 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.0000009578",
-        "priceUsd": "0.00005245",
+        "priceNative": "0.0000001484",
+        "priceUsd": "0.000008581",
         "txns": {
           "m5": {
-            "buys": 18,
-            "sells": 8
+            "buys": 3,
+            "sells": 7
           },
           "h1": {
-            "buys": 374,
-            "sells": 253
+            "buys": 111,
+            "sells": 102
           },
           "h6": {
-            "buys": 2391,
-            "sells": 1754
+            "buys": 1569,
+            "sells": 1317
           },
           "h24": {
-            "buys": 5932,
-            "sells": 4294
+            "buys": 7035,
+            "sells": 5295
           }
         },
         "volume": {
-          "h24": 317887.79,
-          "h6": 141974.35,
-          "h1": 27199.4,
-          "m5": 1049.07
+          "h24": 376110.2,
+          "h6": 93472.52,
+          "h1": 2430.72,
+          "m5": 83.91
         },
         "priceChange": {
-          "m5": -6.58,
-          "h1": -14.38,
-          "h6": 18.46,
-          "h24": 127
+          "m5": -1.5,
+          "h1": 5.36,
+          "h6": -84.31,
+          "h24": -62.81
         },
         "liquidity": {
-          "base": 142789157,
-          "quote": 118.1348,
-          "usd": 13958.82
+          "base": 364504499,
+          "quote": 36.1547,
+          "usd": 5217.84
         },
-        "fdv": 52453,
-        "marketCap": 52453,
+        "fdv": 8582,
+        "marketCap": 8582,
         "pairCreatedAt": 1797571408000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/OM5Z_r6SzOnnLqDG?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/COcsy-bIYcPbD_h7?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump?timestamp=1797602400000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump?timestamp=1797619500000",
           "websites": [
             {
               "url": "https://ahdai.fun/",
@@ -89,7 +89,108 @@
           "active": 10
         }
       },
-      "score": 18.669,
+      "score": 51.916,
+      "risk_score": 22,
+      "risk_score_raw": 1053,
+      "risk_label": "warn",
+      "risks_detail": [
+        "Low Liquidity"
+      ],
+      "mint_authority_renounced": true,
+      "freeze_authority_renounced": true,
+      "lp_locked_pct": 100,
+      "holder_count": 1770,
+      "top10_holder_pct": 66.3
+    },
+    {
+      "source": "dexscreener-boosted",
+      "symbol": "CHEPE",
+      "name": "Chepe",
+      "address": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+      "price_usd": "0.00006950",
+      "market_cap_usd": 69374,
+      "liquidity_usd": 16823.49,
+      "volume_24h_usd": 401920.22,
+      "price_change_24h_pct": 201,
+      "created_age_hours": 2.763148893229167,
+      "url": "https://dexscreener.com/solana/hlby9hpzhjbbwyzqbhnpej1yozv1il7jcx2uvcqushy",
+      "raw": {
+        "chainId": "solana",
+        "dexId": "pumpswap",
+        "url": "https://dexscreener.com/solana/hlby9hpzhjbbwyzqbhnpej1yozv1il7jcx2uvcqushy",
+        "pairAddress": "hLby9hPzHjBbWYZQbhnpeJ1yozV1iL7jCX2UvcQushy",
+        "baseToken": {
+          "address": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+          "name": "Chepe",
+          "symbol": "CHEPE"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        },
+        "priceNative": "0.000001202",
+        "priceUsd": "0.00006950",
+        "txns": {
+          "m5": {
+            "buys": 32,
+            "sells": 25
+          },
+          "h1": {
+            "buys": 806,
+            "sells": 602
+          },
+          "h6": {
+            "buys": 10081,
+            "sells": 7631
+          },
+          "h24": {
+            "buys": 10081,
+            "sells": 7631
+          }
+        },
+        "volume": {
+          "h24": 401920.22,
+          "h6": 401920.22,
+          "h1": 31260.82,
+          "m5": 885.07
+        },
+        "priceChange": {
+          "m5": -3.62,
+          "h1": 33.57,
+          "h6": 201,
+          "h24": 201
+        },
+        "liquidity": {
+          "base": 128736240,
+          "quote": 136.2631,
+          "usd": 16823.49
+        },
+        "fdv": 69374,
+        "marketCap": 69374,
+        "pairCreatedAt": 1797609803000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/8RNkL1oqxSJJkqBO?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/63frNnYgeGvs0ytE?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump?timestamp=1797619500000",
+          "websites": [
+            {
+              "url": "https://warosu.org/biz/image/y78s/IGZTNlLsj/gklbuPg",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/lebombjam/status/2133953880496943536?a=Y6vthYbDKaL1QyZ4kXw&s=20",
+              "type": "twitter"
+            }
+          ]
+        },
+        "boosts": {
+          "active": 20
+        }
+      },
+      "score": 22.515,
       "risk_score": 1,
       "risk_score_raw": 1,
       "risk_label": null,
@@ -97,20 +198,226 @@
       "mint_authority_renounced": true,
       "freeze_authority_renounced": true,
       "lp_locked_pct": 100,
-      "holder_count": 1696,
-      "top10_holder_pct": 37.2
+      "holder_count": 3038,
+      "top10_holder_pct": 33.9
+    },
+    {
+      "source": "dexscreener-boosted",
+      "symbol": "Polsia",
+      "name": "Polsia",
+      "address": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump",
+      "price_usd": "0.000009390",
+      "market_cap_usd": 9378,
+      "liquidity_usd": 5253.84,
+      "volume_24h_usd": 163955.85,
+      "price_change_24h_pct": -60.03,
+      "created_age_hours": 16.816561986558703,
+      "url": "https://dexscreener.com/solana/chwptrecfsaugffnqcupse6jz61kimwtve1mynlu78sq",
+      "raw": {
+        "chainId": "solana",
+        "dexId": "pumpswap",
+        "url": "https://dexscreener.com/solana/chwptrecfsaugffnqcupse6jz61kimwtve1mynlu78sq",
+        "pairAddress": "ChWPtRecfSAUgffnQcUPSe6jZ61kiMWTVe1mYnLU78Sq",
+        "baseToken": {
+          "address": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump",
+          "name": "Polsia",
+          "symbol": "Polsia"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        },
+        "priceNative": "0.0000001624",
+        "priceUsd": "0.000009390",
+        "txns": {
+          "m5": {
+            "buys": 2,
+            "sells": 4
+          },
+          "h1": {
+            "buys": 74,
+            "sells": 43
+          },
+          "h6": {
+            "buys": 545,
+            "sells": 387
+          },
+          "h24": {
+            "buys": 4147,
+            "sells": 3324
+          }
+        },
+        "volume": {
+          "h24": 163955.85,
+          "h6": 16788.26,
+          "h1": 2200.53,
+          "m5": 23.87
+        },
+        "priceChange": {
+          "m5": -3.53,
+          "h1": -24.2,
+          "h6": -42.76,
+          "h24": -60.03
+        },
+        "liquidity": {
+          "base": 331923124,
+          "quote": 36.9686,
+          "usd": 5253.84
+        },
+        "fdv": 9378,
+        "marketCap": 9378,
+        "pairCreatedAt": 1797559211000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/ax_Nc-S56pQ7-Ceu?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/3dPobcLcMZnn4ueA?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump?timestamp=1797619500000",
+          "websites": [
+            {
+              "url": "https://polsia.com/live",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/polsia/status/2034362915525149171?a=d632lop6TmNn0FnUW2g&s=46",
+              "type": "twitter"
+            }
+          ]
+        },
+        "boosts": {
+          "active": 10
+        }
+      },
+      "score": 20.274,
+      "risk_score": 20,
+      "risk_score_raw": 862,
+      "risk_label": "warn",
+      "risks_detail": [
+        "Low Liquidity"
+      ],
+      "mint_authority_renounced": true,
+      "freeze_authority_renounced": true,
+      "lp_locked_pct": 100,
+      "holder_count": 978,
+      "top10_holder_pct": 63.0
+    },
+    {
+      "source": "dexscreener-boosted",
+      "symbol": "EDGE",
+      "name": "Edgenet",
+      "address": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+      "price_usd": "0.000009363",
+      "market_cap_usd": 9116,
+      "liquidity_usd": 5204.3,
+      "volume_24h_usd": 89306.13,
+      "price_change_24h_pct": -57.75,
+      "created_age_hours": 4.086600689290364,
+      "url": "https://dexscreener.com/solana/bej47wfcvamvpepzqeixwoqxngbtscmwjf17yjwbdakb",
+      "raw": {
+        "chainId": "solana",
+        "dexId": "pumpswap",
+        "url": "https://dexscreener.com/solana/bej47wfcvamvpepzqeixwoqxngbtscmwjf17yjwbdakb",
+        "pairAddress": "BeJ47WfcVAmvpepzqeixwoQXNGBTsCMWJF17YJWbdaKB",
+        "baseToken": {
+          "address": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+          "name": "Edgenet",
+          "symbol": "EDGE"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        },
+        "priceNative": "0.0000001620",
+        "priceUsd": "0.000009363",
+        "txns": {
+          "m5": {
+            "buys": 1,
+            "sells": 4
+          },
+          "h1": {
+            "buys": 135,
+            "sells": 102
+          },
+          "h6": {
+            "buys": 2123,
+            "sells": 1786
+          },
+          "h24": {
+            "buys": 2123,
+            "sells": 1786
+          }
+        },
+        "volume": {
+          "h24": 89306.13,
+          "h6": 89306.13,
+          "h1": 5784.64,
+          "m5": 128.21
+        },
+        "priceChange": {
+          "m5": 0.28,
+          "h1": 112,
+          "h6": -57.75,
+          "h24": -57.75
+        },
+        "liquidity": {
+          "base": 332768910,
+          "quote": 36.1304,
+          "usd": 5204.3
+        },
+        "fdv": 9116,
+        "marketCap": 9116,
+        "pairCreatedAt": 1797605039000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/j-4hGrbTgDqBfS8E?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/V-JG9ItLAfVaTiov?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge?timestamp=1797619500000",
+          "websites": [
+            {
+              "url": "https://edgenet.fun/",
+              "label": "Website"
+            },
+            {
+              "url": "https://edgenet.fun/docs",
+              "label": "Docs"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/edgenetdotfun",
+              "type": "twitter"
+            }
+          ]
+        },
+        "boosts": {
+          "active": 10
+        }
+      },
+      "score": 15.699,
+      "risk_score": 21,
+      "risk_score_raw": 912,
+      "risk_label": "warn",
+      "risks_detail": [
+        "Low Liquidity"
+      ],
+      "mint_authority_renounced": true,
+      "freeze_authority_renounced": true,
+      "lp_locked_pct": 100,
+      "holder_count": 791,
+      "top10_holder_pct": 65.3
     },
     {
       "source": "dexscreener-boosted",
       "symbol": "ROBMAS",
       "name": "Robmas",
       "address": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
-      "price_usd": "0.00001620",
-      "market_cap_usd": 16118,
-      "liquidity_usd": 7024.03,
-      "volume_24h_usd": 77913.02,
-      "price_change_24h_pct": -32.27,
-      "created_age_hours": 13.430345024278429,
+      "price_usd": "0.00003677",
+      "market_cap_usd": 36574,
+      "liquidity_usd": 11394.85,
+      "volume_24h_usd": 103239.3,
+      "price_change_24h_pct": 53.69,
+      "created_age_hours": 18.208486481526695,
       "url": "https://dexscreener.com/solana/7p6ghf6qqtkijpygmjdv5wmta8echepdg9ug9mhmxfby",
       "raw": {
         "chainId": "solana",
@@ -127,50 +434,50 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.0000002959",
-        "priceUsd": "0.00001620",
+        "priceNative": "0.0000006362",
+        "priceUsd": "0.00003677",
         "txns": {
           "m5": {
-            "buys": 51,
-            "sells": 26
+            "buys": 2,
+            "sells": 3
           },
           "h1": {
-            "buys": 501,
-            "sells": 220
+            "buys": 189,
+            "sells": 114
           },
           "h6": {
-            "buys": 663,
-            "sells": 317
+            "buys": 2429,
+            "sells": 1294
           },
           "h24": {
-            "buys": 5024,
-            "sells": 2683
+            "buys": 6935,
+            "sells": 3751
           }
         },
         "volume": {
-          "h24": 77913.02,
-          "h6": 7592.34,
-          "h1": 2880.63,
-          "m5": 703.73
+          "h24": 103239.3,
+          "h6": 28449.22,
+          "h1": 4703.41,
+          "m5": 92.99
         },
         "priceChange": {
-          "m5": -7.06,
-          "h1": -27.75,
-          "h6": -21.4,
-          "h24": -32.27
+          "m5": 0.25,
+          "h1": -21.26,
+          "h6": 76.61,
+          "h24": 53.69
         },
         "liquidity": {
-          "base": 245685758,
-          "quote": 55.5556,
-          "usd": 7024.03
+          "base": 167747923,
+          "quote": 90.409,
+          "usd": 11394.85
         },
-        "fdv": 16118,
-        "marketCap": 16118,
+        "fdv": 36574,
+        "marketCap": 36574,
         "pairCreatedAt": 1797554200000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/cvWhoLPymS8RWXxt?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/EwUE_4OlcYkltjqW?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump?timestamp=1797602400000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump?timestamp=1797619500000",
           "websites": [
             {
               "url": "https://robmas.com/",
@@ -192,7 +499,7 @@
           "active": 10
         }
       },
-      "score": 7.989,
+      "score": 5.623,
       "risk_score": 80,
       "risk_score_raw": 120001,
       "risk_label": "danger",
@@ -202,8 +509,8 @@
       "mint_authority_renounced": true,
       "freeze_authority_renounced": true,
       "lp_locked_pct": 100,
-      "holder_count": 908,
-      "top10_holder_pct": 54.4
+      "holder_count": 1017,
+      "top10_holder_pct": 48.6
     }
   ]
 }
